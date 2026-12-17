@@ -26,7 +26,7 @@ public final class RedAutoPlan {
     public enum Step {
         // STEP                 FORWARD   LEFT    TURN°   POWER  TOLERANCE  SECONDS
 
-        CLEAR_WALL_FORWARD (  4.0,   0.0,   0.0,  0.35,  0.5,  0.0),
+        CLEAR_WALL_FORWARD (  5.0,   0.0,   0.0,  0.35,  0.5,  0.0),
         SHOOT_1            (  0.0,   0.0,   0.0,  0.00,  0.0,  3.0),
         TURN_LEFT_90       (  0.0,   0.0, 180.0,  1.00,  5.0,  0.0),
         CLEAR_WALL_STRAFE  (-5.0, -46.0,   0.0,  1.0,  3.0,  0.0),

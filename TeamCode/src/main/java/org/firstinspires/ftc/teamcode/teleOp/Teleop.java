@@ -244,7 +244,7 @@ public class Teleop extends OpMode {
 
             // X: SLOW INTAKE / ANTI-JAM
             // Both motors run regardless of shooter readiness.
-            intake.setPower(0.70);
+            intake.setPower(0.80);
             transfer.setPower(0.15);
 
         } else {
@@ -610,7 +610,6 @@ public class Teleop extends OpMode {
         // Shooter readiness still prevents A-button feeding
         // without a valid ball selection.
         autoSpeedStatus = "NO RAMP SELECTION - 1100 TPS";
-        lastAutoVisionSpeed = POLLEN_FIXED_SPEED_TPS;
         return POLLEN_FIXED_SPEED_TPS;
     }
 
